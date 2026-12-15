@@ -16,6 +16,10 @@ I planned and built this with Grok Bot, an AI assistant, helping me. It suggeste
 
 ## Hardware
 
+<img src="docs/images/desk-setup.jpg" alt="Netgear GS305E switch sitting on the ThinkCentre M920x Tiny, with the Raspberry Pi 5 to the left and loose cables in front" width="500">
+
+*The lab as it sits today: the switch on top of the ThinkCentre, the Pi on the left. The cable management will get fixed once it all goes in a rack.*
+
 | Device | What it is | Job |
 | --- | --- | --- |
 | pve1 | Lenovo ThinkCentre M920x Tiny, 32GB RAM, the 256GB NVMe it came with plus a 2TB NVMe I added | Proxmox server that hosts the agents VM |
