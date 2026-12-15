@@ -55,3 +55,7 @@ Solid lines are the normal home network. Dotted lines go over Tailscale, a priva
 Plus [lessons learned](docs/lessons-learned.md), the short version of what I'd tell someone starting out.
 
 A note on privacy: this repo is public, so my Tailscale addresses, tailnet name, and anything secret are replaced with placeholders. The home network addresses (192.168.1.x) are the normal private kind every home router hands out, so I left a few in where they make the steps easier to follow.
+
+## License
+
+The writing in this repo is shared under [CC BY 4.0](LICENSE). Feel free to reuse it, just give credit.
